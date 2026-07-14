@@ -1,10 +1,10 @@
 # CreativeScrape Screensaver 2.0
 
-**An ambient-inspiration screensaver for macOS.** A slowly rotating 4×4 mosaic of beautiful, strange, and inspiring imagery — pulled from sources *you* curate. A modern, open-source revival of the original [CreativeScrape](https://web.archive.org/web/20080823162515/http://creativescrape.com/) (2008) by Amy Hoy & Thomas Fuchs.
+**An ambient-inspiration experience.** A slowly rotating 4×4 mosaic of beautiful, strange, and inspiring imagery — pulled from sources *you* curate. **Watch it live in your browser, or install it as a native macOS screensaver.** A modern, open-source revival of the original [CreativeScrape](https://web.archive.org/web/20080823162515/http://creativescrape.com/) (2008) by Amy Hoy & Thomas Fuchs.
 
-> Your idle screen becomes a self-refreshing mood board. Point it at your own image folders and curated links; it does the rest.
+> Your screen becomes a self-refreshing mood board. Point it at your own image folders and curated links; it does the rest.
 
-![screenshot placeholder — add a capture of the running grid here](docs/screenshot.png)
+<img width="576" height="559" alt="creative-scrape" src="https://github.com/user-attachments/assets/36616674-5b56-4e95-85e7-10ff2483c322" />
 
 ---
 
@@ -20,14 +20,34 @@ CreativeScrape never copies, stores, or modifies images. Like a feed reader, it 
 
 ---
 
-## Requirements
+## Two ways to watch
+
+### 1. In your browser — no install 🌐
+
+Just like the original creativescrape.com, CreativeScrape lives on the web. **Open the live page, expand your browser to fullscreen, and sit back** — the grid loads, the images begin their slow zoom, and you've got an ambient art show running. Nothing to download, nothing to configure.
+
+> **▶ Watch the live version:** _add your GitHub Pages / Cloudflare Pages URL here once published_
+>
+> Running it locally instead? Just open `web/index.html` in any modern browser and go fullscreen — it's the exact same engine.
+
+The browser version runs anywhere a modern browser does — Mac, Windows, or Linux.
+
+### 2. As a macOS screensaver 🖥️
+
+Install the `.saver` and CreativeScrape takes over automatically whenever your Mac goes idle — the same experience, running natively. See the install steps below.
+
+---
+
+## Requirements (macOS screensaver)
 
 - **Apple Silicon Mac** (M-series).
 - **macOS Tahoe (26) or later.**
 
+*(The browser version has no such requirements — any current browser works.)*
+
 ---
 
-## Install
+## Install the macOS screensaver
 
 CreativeScrape is distributed as a **free, unsigned** screensaver (no App Store, no paid developer account — just like the 2008 original). Because it's unsigned, macOS Gatekeeper will ask you to confirm the first time. This is normal for indie screensavers.
 
@@ -38,7 +58,7 @@ CreativeScrape is distributed as a **free, unsigned** screensaver (no App Store,
 4. Confirm you want to install it (choose **install for this user** if asked).
 5. Go to **System Settings → Screen Saver**, pick **CreativeScrape**, and you're set.
 
-> Prefer not to install anything? You can also just run the **web version** — open `web/index.html` in a browser and go fullscreen. It's the exact same engine.
+> Prefer not to install anything? Use the **browser version** instead — see [Two ways to watch](#two-ways-to-watch) above.
 
 ---
 
@@ -140,3 +160,4 @@ Original concept and 2008 implementation by **Amy Hoy** and **Thomas Fuchs**. Th
 ## License
 
 [MIT](LICENSE) — free to use, fork, and share.
+
