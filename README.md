@@ -1,4 +1,4 @@
-# CreativeScrape Screensaver-2.0
+# CreativeScrape Screensaver 2.0
 
 **An ambient-inspiration screensaver for macOS.** A slowly rotating 4×4 mosaic of beautiful, strange, and inspiring imagery — pulled from sources *you* curate. A modern, open-source revival of the original [CreativeScrape](https://web.archive.org/web/20080823162515/http://creativescrape.com/) (2008) by Amy Hoy & Thomas Fuchs.
 
